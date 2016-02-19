@@ -1,0 +1,1 @@
+[Usando "Gradient descent"](http://nbviewer.jupyter.org/github/fratava/MachineLearning/blob/master/Gradient.descent.ipynb)
