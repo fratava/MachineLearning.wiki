@@ -1,1 +1,1 @@
-[Usando "Gradient descent"](http://nbviewer.jupyter.org/github/fratava/MachineLearning/blob/master/Gradient.descent.ipynb)
+[Usando "Gradient descent"](http://nbviewer.jupyter.org/github/fratava/MachineLearning/blob/master/Linear_Regression_GD/Gradient%20descent.ipynb)
