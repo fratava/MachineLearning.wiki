@@ -5,7 +5,7 @@
     sudo apt-get install julia
     ```
 * If you use other distributions go to [Julia](http://julialang.org/downloads/platform.html) 
-* If you use OSx download anaconda: [Julia](http://julialang.org/downloads/)
+* If you use OSx download julia for mac: [Julia](http://julialang.org/downloads/)
 
 
 # Run a file
